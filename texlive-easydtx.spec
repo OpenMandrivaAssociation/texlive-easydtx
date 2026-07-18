@@ -1,5 +1,6 @@
 %global tl_name easydtx
 %global tl_revision 72952
+%global tl_bin_links edtx2dtx:%{_texmfdistdir}/scripts/easydtx/edtx2dtx.pl
 
 Name:		texlive-%{tl_name}
 Epoch:		1
@@ -15,6 +16,8 @@ BuildArch:	noarch
 BuildSystem:	texlive
 Requires:	texlive(easydtx.bin)
 Provides:	texlive(%{tl_name}) = %{tl_revision}
+Provides:	texlive(%{tl_name}.bin) = %{tl_revision}
+Provides:	texlive-%{tl_name}.bin = %{EVRD}
 
 %description
 EasyDTX is a variant of the DTX format which eliminates the need for all
